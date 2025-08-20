@@ -1,0 +1,5 @@
+ResNet18 baseline: https://wandb.ai/angela_911206/RFMiD%20/runs/5b2dno35?nw=nwuserangela911206
+ResNet50 baseline: https://wandb.ai/angela_911206/RFMiD%20/runs/3xp4kvtl?nw=nwuserangela911206
+VGG16 baseline: https://wandb.ai/angela_911206/RFMiD%20/runs/ydw8nfs1?nw=nwuserangela911206
+ResNet18 + FocalLoss: https://wandb.ai/angela_911206/RFMiD%20/runs/oig3ltjm?nw=nwuserangela911206
+ResNet18 + FocalLoss + learning_rate=0.001: https://wandb.ai/angela_911206/RFMiD%20/runs/29ir0k9k/workspace?nw=nwuserangela911206
